@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="sidebar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1b2a"/>
+      <stop offset="100%" style="stop-color:#1b2a4a"/>
+    </linearGradient>
+    <linearGradient id="cardGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#059669"/>
+      <stop offset="100%" style="stop-color:#10b981"/>
+    </linearGradient>
+    <linearGradient id="cardBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="cardIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4f46e5"/>
+      <stop offset="100%" style="stop-color:#818cf8"/>
+    </linearGradient>
+    <linearGradient id="cardOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d97706"/>
+      <stop offset="100%" style="stop-color:#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="barChart" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6"/>
+      <stop offset="100%" style="stop-color:#bfdbfe"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main background -->
+  <rect width="1440" height="900" fill="#f1f5f9"/>
+
+  <!-- ===== SIDEBAR ===== -->
+  <rect x="0" y="0" width="240" height="900" fill="url(#sidebar)"/>
+
+  <!-- Logo area -->
+  <rect x="0" y="0" width="240" height="72" fill="rgba(255,255,255,0.05)"/>
+  <text x="40" y="33" font-size="22" fill="white">🚀</text>
+  <text x="70" y="30" font-size="15" font-weight="700" fill="white">GALACTIC POS</text>
+  <text x="70" y="48" font-size="11" fill="rgba(255,255,255,0.5)">Management System</text>
+
+  <!-- User badge -->
+  <rect x="12" y="82" width="216" height="52" rx="10" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="38" cy="108" r="16" fill="#4f46e5"/>
+  <text x="38" y="113" text-anchor="middle" font-size="14" fill="white">A</text>
+  <text x="62" y="104" font-size="13" font-weight="600" fill="white">Admin User</text>
+  <text x="62" y="120" font-size="11" fill="rgba(255,255,255,0.5)">Administrator</text>
+
+  <!-- Nav Items -->
+  <!-- Dashboard (active) -->
+  <rect x="12" y="150" width="216" height="40" rx="8" fill="#4f46e5"/>
+  <text x="36" y="175" font-size="14" fill="white">📊</text>
+  <text x="58" y="176" font-size="13" font-weight="600" fill="white">Dashboard</text>
+
+  <!-- Other nav items -->
+  <text x="36" y="214" font-size="14" fill="rgba(255,255,255,0.6)">📦</text>
+  <text x="58" y="215" font-size="13" fill="rgba(255,255,255,0.65)">Products</text>
+
+  <text x="36" y="251" font-size="14" fill="rgba(255,255,255,0.6)">🏷</text>
+  <text x="58" y="252" font-size="13" fill="rgba(255,255,255,0.65)">Categories</text>
+
+  <text x="36" y="288" font-size="14" fill="rgba(255,255,255,0.6)">📋</text>
+  <text x="58" y="289" font-size="13" fill="rgba(255,255,255,0.65)">Inventory</text>
+
+  <text x="36" y="325" font-size="14" fill="rgba(255,255,255,0.6)">💳</text>
+  <text x="58" y="326" font-size="13" fill="rgba(255,255,255,0.65)">Transactions</text>
+
+  <text x="36" y="362" font-size="14" fill="rgba(255,255,255,0.6)">📈</text>
+  <text x="58" y="363" font-size="13" fill="rgba(255,255,255,0.65)">Reports</text>
+
+  <text x="36" y="399" font-size="14" fill="rgba(255,255,255,0.6)">👥</text>
+  <text x="58" y="400" font-size="13" fill="rgba(255,255,255,0.65)">Users</text>
+
+  <text x="36" y="436" font-size="14" fill="rgba(255,255,255,0.6)">🚚</text>
+  <text x="58" y="437" font-size="13" fill="rgba(255,255,255,0.65)">Suppliers</text>
+
+  <text x="36" y="473" font-size="14" fill="rgba(255,255,255,0.6)">👤</text>
+  <text x="58" y="474" font-size="13" fill="rgba(255,255,255,0.65)">Customers</text>
+
+  <!-- Divider -->
+  <line x1="20" y1="490" x2="220" y2="490" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="36" y="514" font-size="14" fill="rgba(255,255,255,0.6)">📜</text>
+  <text x="58" y="515" font-size="13" fill="rgba(255,255,255,0.65)">Activity Logs</text>
+
+  <text x="36" y="551" font-size="14" fill="rgba(255,255,255,0.6)">💾</text>
+  <text x="58" y="552" font-size="13" fill="rgba(255,255,255,0.65)">Backup</text>
+
+  <!-- Logout at bottom -->
+  <rect x="12" y="840" width="216" height="40" rx="8" fill="rgba(239,68,68,0.15)"/>
+  <text x="36" y="865" font-size="14" fill="#f87171">🚪</text>
+  <text x="58" y="866" font-size="13" fill="#f87171">Logout</text>
+
+  <!-- ===== TOP HEADER ===== -->
+  <rect x="240" y="0" width="1200" height="60" fill="white" />
+  <line x1="240" y1="60" x2="1440" y2="60" stroke="#e2e8f0" stroke-width="1"/>
+
+  <text x="268" y="26" font-size="18" font-weight="700" fill="#1e293b">Admin Dashboard</text>
+  <text x="268" y="46" font-size="12" fill="#64748b">Welcome back, Admin! Here's what's happening today.</text>
+
+  <!-- Header right -->
+  <text x="1360" y="35" font-size="20" fill="#64748b">🔔</text>
+  <circle cx="1376" cy="22" r="6" fill="#ef4444"/>
+  <text x="1376" y="26" text-anchor="middle" font-size="8" font-weight="700" fill="white">3</text>
+
+  <!-- ===== STAT CARDS ===== -->
+  <!-- Card 1: Today's Sales -->
+  <rect x="264" y="80" width="260" height="100" rx="12" fill="url(#cardGreen)"/>
+  <text x="290" y="112" font-size="13" fill="rgba(255,255,255,0.85)">Today's Sales</text>
+  <text x="290" y="145" font-size="26" font-weight="700" fill="white">₱12,450.00</text>
+  <text x="290" y="168" font-size="12" fill="rgba(255,255,255,0.75)">↑ 18 transactions today</text>
+  <text x="488" y="140" font-size="36" fill="rgba(255,255,255,0.3)">💰</text>
+
+  <!-- Card 2: This Week -->
+  <rect x="544" y="80" width="260" height="100" rx="12" fill="url(#cardBlue)"/>
+  <text x="570" y="112" font-size="13" fill="rgba(255,255,255,0.85)">This Week</text>
+  <text x="570" y="145" font-size="26" font-weight="700" fill="white">₱68,200.00</text>
+  <text x="570" y="168" font-size="12" fill="rgba(255,255,255,0.75)">Weekly revenue</text>
+  <text x="768" y="140" font-size="36" fill="rgba(255,255,255,0.3)">📈</text>
+
+  <!-- Card 3: This Month -->
+  <rect x="824" y="80" width="260" height="100" rx="12" fill="url(#cardIndigo)"/>
+  <text x="850" y="112" font-size="13" fill="rgba(255,255,255,0.85)">This Month</text>
+  <text x="850" y="145" font-size="26" font-weight="700" fill="white">₱245,800.00</text>
+  <text x="850" y="168" font-size="12" fill="rgba(255,255,255,0.75)">Monthly revenue</text>
+  <text x="1048" y="140" font-size="36" fill="rgba(255,255,255,0.3)">📅</text>
+
+  <!-- Card 4: Total Products -->
+  <rect x="1104" y="80" width="260" height="100" rx="12" fill="url(#cardOrange)"/>
+  <text x="1130" y="112" font-size="13" fill="rgba(255,255,255,0.85)">Total Products</text>
+  <text x="1130" y="145" font-size="26" font-weight="700" fill="white">148</text>
+  <text x="1130" y="168" font-size="12" fill="rgba(255,255,255,0.75)">12 categories</text>
+  <text x="1328" y="140" font-size="36" fill="rgba(255,255,255,0.3)">📦</text>
+
+  <!-- ===== ALERT BANNER ===== -->
+  <rect x="264" y="198" width="1100" height="36" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1"/>
+  <text x="286" y="221" font-size="13" fill="#92400e">⚠️  3 products are running low on stock.  </text>
+  <text x="680" y="221" font-size="13" font-weight="600" fill="#d97706">Restock Now →</text>
+
+  <!-- ===== SALES CHART ===== -->
+  <rect x="264" y="250" width="720" height="290" rx="12" fill="white"/>
+  <text x="290" y="278" font-size="14" font-weight="600" fill="#1e293b">📊  Sales Overview (Last 7 Days)</text>
+  <line x1="264" y1="288" x2="984" y2="288" stroke="#f1f5f9" stroke-width="1"/>
+
+  <!-- Y-axis labels -->
+  <text x="278" y="320" font-size="10" fill="#94a3b8">₱15k</text>
+  <text x="278" y="355" font-size="10" fill="#94a3b8">₱12k</text>
+  <text x="278" y="390" font-size="10" fill="#94a3b8">₱9k</text>
+  <text x="278" y="425" font-size="10" fill="#94a3b8">₱6k</text>
+  <text x="278" y="460" font-size="10" fill="#94a3b8">₱3k</text>
+  <text x="278" y="495" font-size="10" fill="#94a3b8">₱0</text>
+
+  <!-- Grid lines -->
+  <line x1="308" y1="318" x2="968" y2="318" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="308" y1="353" x2="968" y2="353" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="308" y1="388" x2="968" y2="388" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="308" y1="423" x2="968" y2="423" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="308" y1="458" x2="968" y2="458" stroke="#f1f5f9" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="308" y1="493" x2="968" y2="493" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Bars (7 days) -->
+  <!-- Day 1 -->
+  <rect x="320" y="420" width="72" height="73" rx="5" fill="url(#barChart)" opacity="0.85"/>
+  <text x="356" y="510" text-anchor="middle" font-size="10" fill="#64748b">Feb 26</text>
+  <!-- Day 2 -->
+  <rect x="428" y="380" width="72" height="113" rx="5" fill="url(#barChart)" opacity="0.85"/>
+  <text x="464" y="510" text-anchor="middle" font-size="10" fill="#64748b">Feb 27</text>
+  <!-- Day 3 -->
+  <rect x="536" y="340" width="72" height="153" rx="5" fill="url(#barChart)" opacity="0.85"/>
+  <text x="572" y="510" text-anchor="middle" font-size="10" fill="#64748b">Feb 28</text>
+  <!-- Day 4 -->
+  <rect x="644" y="360" width="72" height="133" rx="5" fill="url(#barChart)" opacity="0.85"/>
+  <text x="680" y="510" text-anchor="middle" font-size="10" fill="#64748b">Mar 01</text>
+  <!-- Day 5 -->
+  <rect x="752" y="318" width="72" height="175" rx="5" fill="#3b82f6" opacity="0.9"/>
+  <text x="788" y="510" text-anchor="middle" font-size="10" fill="#64748b">Mar 02</text>
+  <!-- Day 6 -->
+  <rect x="860" y="395" width="72" height="98" rx="5" fill="url(#barChart)" opacity="0.85"/>
+  <text x="896" y="510" text-anchor="middle" font-size="10" fill="#64748b">Mar 03</text>
+  <!-- Day 7 (today) highlight -->
+  <rect x="860" y="395" width="72" height="98" rx="5" fill="url(#barChart)" opacity="0.85"/>
+
+  <!-- ===== QUICK STATS ===== -->
+  <rect x="1004" y="250" width="360" height="290" rx="12" fill="white"/>
+  <text x="1030" y="278" font-size="14" font-weight="600" fill="#1e293b">⚡  Quick Stats</text>
+  <line x1="1004" y1="288" x2="1364" y2="288" stroke="#f1f5f9" stroke-width="1"/>
+
+  <!-- stat rows -->
+  <text x="1030" y="325" font-size="13" fill="#64748b">Total Users</text>
+  <rect x="1290" y="310" width="50" height="24" rx="12" fill="#dbeafe"/>
+  <text x="1315" y="326" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">8</text>
+
+  <line x1="1030" y1="345" x2="1344" y2="345" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="1030" y="368" font-size="13" fill="#64748b">Categories</text>
+  <rect x="1290" y="354" width="50" height="24" rx="12" fill="#cffafe"/>
+  <text x="1315" y="370" text-anchor="middle" font-size="13" font-weight="700" fill="#0e7490">12</text>
+
+  <line x1="1030" y1="388" x2="1344" y2="388" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="1030" y="411" font-size="13" fill="#64748b">Low Stock Items</text>
+  <rect x="1283" y="397" width="57" height="24" rx="12" fill="#fef3c7"/>
+  <text x="1311" y="413" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">3</text>
+
+  <line x1="1030" y1="431" x2="1344" y2="431" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="1030" y="454" font-size="13" fill="#64748b">Out of Stock</text>
+  <rect x="1290" y="440" width="50" height="24" rx="12" fill="#fee2e2"/>
+  <text x="1315" y="456" text-anchor="middle" font-size="13" font-weight="700" fill="#b91c1c">1</text>
+
+  <!-- Action Buttons -->
+  <rect x="1020" y="482" width="152" height="36" rx="8" fill="none" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="1096" y="505" text-anchor="middle" font-size="12" font-weight="600" fill="#3b82f6">📦 Manage Products</text>
+  <rect x="1184" y="482" width="168" height="36" rx="8" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="1268" y="505" text-anchor="middle" font-size="12" font-weight="600" fill="#d97706">📋 Manage Inventory</text>
+
+  <!-- ===== RECENT TRANSACTIONS ===== -->
+  <rect x="264" y="558" width="720" height="300" rx="12" fill="white"/>
+  <text x="290" y="586" font-size="14" font-weight="600" fill="#1e293b">🧾  Recent Transactions</text>
+  <rect x="900" y="568" width="72" height="28" rx="6" fill="none" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="936" y="587" text-anchor="middle" font-size="11" font-weight="600" fill="#4f46e5">View All</text>
+  <line x1="264" y1="598" x2="984" y2="598" stroke="#f1f5f9" stroke-width="1"/>
+
+  <!-- Table header -->
+  <rect x="264" y="598" width="720" height="32" fill="#f8fafc"/>
+  <text x="280" y="619" font-size="11" font-weight="600" fill="#94a3b8">TRANSACTION ID</text>
+  <text x="430" y="619" font-size="11" font-weight="600" fill="#94a3b8">CASHIER</text>
+  <text x="560" y="619" font-size="11" font-weight="600" fill="#94a3b8">TOTAL</text>
+  <text x="660" y="619" font-size="11" font-weight="600" fill="#94a3b8">PAYMENT</text>
+  <text x="790" y="619" font-size="11" font-weight="600" fill="#94a3b8">DATE</text>
+  <text x="940" y="619" font-size="11" font-weight="600" fill="#94a3b8">ACTION</text>
+
+  <!-- Row 1 -->
+  <text x="280" y="650" font-size="12" fill="#4f46e5">TXN-20240304-001</text>
+  <text x="430" y="650" font-size="12" fill="#374151">John Cruz</text>
+  <text x="560" y="650" font-size="12" font-weight="600" fill="#1e293b">₱1,250.00</text>
+  <rect x="660" y="635" width="56" height="22" rx="11" fill="#dcfce7"/>
+  <text x="688" y="650" text-anchor="middle" font-size="11" font-weight="600" fill="#166534">Cash</text>
+  <text x="790" y="650" font-size="11" fill="#64748b">Mar 04, 09:12</text>
+  <rect x="946" y="636" width="28" height="22" rx="5" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="960" y="651" text-anchor="middle" font-size="12" fill="#4f46e5">👁</text>
+
+  <line x1="264" y1="660" x2="984" y2="660" stroke="#f8fafc" stroke-width="1"/>
+
+  <!-- Row 2 -->
+  <text x="280" y="685" font-size="12" fill="#4f46e5">TXN-20240304-002</text>
+  <text x="430" y="685" font-size="12" fill="#374151">Maria Santos</text>
+  <text x="560" y="685" font-size="12" font-weight="600" fill="#1e293b">₱875.50</text>
+  <rect x="660" y="670" width="72" height="22" rx="11" fill="#cffafe"/>
+  <text x="696" y="685" text-anchor="middle" font-size="11" font-weight="600" fill="#0e7490">E-Wallet</text>
+  <text x="790" y="685" font-size="11" fill="#64748b">Mar 04, 10:45</text>
+  <rect x="946" y="671" width="28" height="22" rx="5" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="960" y="686" text-anchor="middle" font-size="12" fill="#4f46e5">👁</text>
+
+  <line x1="264" y1="695" x2="984" y2="695" stroke="#f8fafc" stroke-width="1"/>
+
+  <!-- Row 3 -->
+  <text x="280" y="720" font-size="12" fill="#4f46e5">TXN-20240304-003</text>
+  <text x="430" y="720" font-size="12" fill="#374151">John Cruz</text>
+  <text x="560" y="720" font-size="12" font-weight="600" fill="#1e293b">₱3,400.00</text>
+  <rect x="660" y="705" width="52" height="22" rx="11" fill="#dbeafe"/>
+  <text x="686" y="720" text-anchor="middle" font-size="11" font-weight="600" fill="#1d4ed8">Card</text>
+  <text x="790" y="720" font-size="11" fill="#64748b">Mar 04, 11:30</text>
+  <rect x="946" y="706" width="28" height="22" rx="5" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="960" y="721" text-anchor="middle" font-size="12" fill="#4f46e5">👁</text>
+
+  <!-- ===== LOW STOCK ALERT PANEL ===== -->
+  <rect x="1004" y="558" width="360" height="190" rx="12" fill="white"/>
+  <rect x="1004" y="558" width="360" height="42" rx="12" fill="#fef9c3"/>
+  <rect x="1004" y="578" width="360" height="22" fill="#fef9c3"/>
+  <text x="1030" y="586" font-size="14" font-weight="600" fill="#b45309">⚠️  Low Stock Alert</text>
+  <line x1="1004" y1="600" x2="1364" y2="600" stroke="#fcd34d" stroke-width="1"/>
+
+  <text x="1030" y="625" font-size="12" font-weight="600" fill="#1e293b">Mineral Water 500ml</text>
+  <text x="1030" y="641" font-size="11" fill="#94a3b8">BAR-001234</text>
+  <rect x="1300" y="614" width="48" height="24" rx="12" fill="#fef3c7"/>
+  <text x="1324" y="630" text-anchor="middle" font-size="12" font-weight="600" fill="#b45309">2 left</text>
+
+  <line x1="1020" y1="655" x2="1348" y2="655" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="1030" y="675" font-size="12" font-weight="600" fill="#1e293b">Coca-Cola 1.5L</text>
+  <text x="1030" y="691" font-size="11" fill="#94a3b8">BAR-005678</text>
+  <rect x="1300" y="664" width="48" height="24" rx="12" fill="#fee2e2"/>
+  <text x="1324" y="680" text-anchor="middle" font-size="12" font-weight="600" fill="#b91c1c">0 left</text>
+
+  <line x1="1020" y1="700" x2="1348" y2="700" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="1030" y="720" font-size="12" font-weight="600" fill="#1e293b">Lay's Chips Original</text>
+  <text x="1030" y="736" font-size="11" fill="#94a3b8">BAR-009012</text>
+  <rect x="1300" y="710" width="48" height="24" rx="12" fill="#fef3c7"/>
+  <text x="1324" y="726" text-anchor="middle" font-size="12" font-weight="600" fill="#b45309">4 left</text>
+
+  <!-- ===== TOP PRODUCTS ===== -->
+  <rect x="1004" y="758" width="360" height="100" rx="12" fill="white"/>
+  <text x="1030" y="785" font-size="14" font-weight="600" fill="#1e293b">🏆  Top Products Today</text>
+  <line x1="1004" y1="795" x2="1364" y2="795" stroke="#f1f5f9" stroke-width="1"/>
+
+  <rect x="1016" y="806" width="22" height="22" rx="11" fill="#4f46e5"/>
+  <text x="1027" y="821" text-anchor="middle" font-size="11" font-weight="700" fill="white">1</text>
+  <text x="1048" y="821" font-size="12" fill="#374151">Mineral Water 500ml</text>
+  <rect x="1300" y="806" width="52" height="22" rx="11" fill="#dcfce7"/>
+  <text x="1326" y="821" text-anchor="middle" font-size="11" font-weight="600" fill="#166534">32 sold</text>
+
+  <rect x="1016" y="834" width="22" height="22" rx="11" fill="#3b82f6"/>
+  <text x="1027" y="849" text-anchor="middle" font-size="11" font-weight="700" fill="white">2</text>
+  <text x="1048" y="849" font-size="12" fill="#374151">Coca-Cola Regular</text>
+  <rect x="1300" y="834" width="52" height="22" rx="11" fill="#dcfce7"/>
+  <text x="1326" y="849" text-anchor="middle" font-size="11" font-weight="600" fill="#166534">28 sold</text>
+
+  <!-- Screen label -->
+  <text x="264" y="878" font-size="11" fill="#94a3b8">FIGMA DESIGN — Admin Dashboard · Galactic POS System v1.0</text>
+</svg>
