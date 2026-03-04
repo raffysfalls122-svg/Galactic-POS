@@ -1,0 +1,293 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0d1b2a"/>
+      <stop offset="100%" style="stop-color:#1b2a4a"/>
+    </linearGradient>
+    <linearGradient id="btnPrimary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4f46e5"/>
+      <stop offset="100%" style="stop-color:#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="btnSuccess" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#059669"/>
+      <stop offset="100%" style="stop-color:#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="900" fill="#f1f5f9"/>
+
+  <!-- ===== TOP BAR ===== -->
+  <rect x="0" y="0" width="1440" height="58" fill="url(#header)"/>
+  <text x="24" y="24" font-size="18" fill="white">🚀</text>
+  <text x="50" y="22" font-size="15" font-weight="700" fill="white">GALACTIC POS</text>
+  <text x="50" y="40" font-size="11" fill="rgba(255,255,255,0.5)">Cashier Interface</text>
+
+  <!-- Cashier info -->
+  <circle cx="1290" cy="29" r="16" fill="#4f46e5"/>
+  <text x="1290" y="34" text-anchor="middle" font-size="14" fill="white">C</text>
+  <text x="1314" y="24" font-size="13" font-weight="600" fill="white">Maria Santos</text>
+  <text x="1314" y="40" font-size="11" fill="rgba(255,255,255,0.6)">Cashier</text>
+  <text x="1410" y="34" font-size="11" fill="rgba(255,255,255,0.5)">🚪 Logout</text>
+
+  <!-- Date/time -->
+  <text x="700" y="22" text-anchor="middle" font-size="13" fill="rgba(255,255,255,0.7)">📅 March 4, 2025</text>
+  <text x="700" y="40" text-anchor="middle" font-size="16" font-weight="700" fill="white">10:45 AM</text>
+
+  <!-- ===== LEFT PANEL: Product Search & Grid ===== -->
+  <!-- Search bar -->
+  <rect x="12" y="70" width="800" height="44" rx="10" fill="white"/>
+  <text x="36" y="97" font-size="13" fill="#94a3b8">🔍  Search products by name or barcode...</text>
+  <rect x="740" y="76" width="66" height="32" rx="8" fill="url(#btnPrimary)"/>
+  <text x="773" y="97" text-anchor="middle" font-size="12" font-weight="600" fill="white">Search</text>
+
+  <!-- Category filter tabs -->
+  <rect x="12" y="124" width="800" height="38" rx="8" fill="white"/>
+  <rect x="16" y="128" width="80" height="30" rx="6" fill="#4f46e5"/>
+  <text x="56" y="147" text-anchor="middle" font-size="12" font-weight="600" fill="white">All Items</text>
+  <text x="132" y="147" font-size="12" fill="#64748b">Beverages</text>
+  <text x="218" y="147" font-size="12" fill="#64748b">Snacks</text>
+  <text x="290" y="147" font-size="12" fill="#64748b">Dairy</text>
+  <text x="346" y="147" font-size="12" fill="#64748b">Canned Goods</text>
+  <text x="456" y="147" font-size="12" fill="#64748b">Frozen</text>
+  <text x="516" y="147" font-size="12" fill="#64748b">Personal Care</text>
+  <text x="630" y="147" font-size="12" fill="#64748b">Household</text>
+
+  <!-- Product Grid (4 columns × 3 rows) -->
+  <!-- Row 1 -->
+  <!-- P1 -->
+  <rect x="12" y="172" width="186" height="160" rx="10" fill="white"/>
+  <rect x="28" y="182" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="105" y="240" text-anchor="middle" font-size="40">🧴</text>
+  <text x="105" y="296" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Mineral Water 500ml</text>
+  <text x="105" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱18.00</text>
+  <text x="105" y="327" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 48</text>
+
+  <!-- P2 -->
+  <rect x="208" y="172" width="186" height="160" rx="10" fill="white"/>
+  <rect x="224" y="182" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="301" y="240" text-anchor="middle" font-size="40">🥤</text>
+  <text x="301" y="296" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Coca-Cola Regular</text>
+  <text x="301" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱35.00</text>
+  <text x="301" y="327" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 24</text>
+
+  <!-- P3 -->
+  <rect x="404" y="172" width="186" height="160" rx="10" fill="white"/>
+  <rect x="420" y="182" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="497" y="240" text-anchor="middle" font-size="40">🍟</text>
+  <text x="497" y="296" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Lay's Chips Original</text>
+  <text x="497" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱55.00</text>
+  <text x="497" y="327" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 60</text>
+
+  <!-- P4 -->
+  <rect x="600" y="172" width="186" height="160" rx="10" fill="white"/>
+  <rect x="616" y="182" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="693" y="240" text-anchor="middle" font-size="40">🥛</text>
+  <text x="693" y="296" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Fresh Milk 1L</text>
+  <text x="693" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱90.00</text>
+  <text x="693" y="327" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 15</text>
+
+  <!-- Row 2 -->
+  <!-- P5 -->
+  <rect x="12" y="342" width="186" height="160" rx="10" fill="white"/>
+  <rect x="28" y="352" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="105" y="410" text-anchor="middle" font-size="40">🍫</text>
+  <text x="105" y="466" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Choco Bar 50g</text>
+  <text x="105" y="482" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱25.00</text>
+  <text x="105" y="497" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 72</text>
+
+  <!-- P6 -->
+  <rect x="208" y="342" width="186" height="160" rx="10" fill="white"/>
+  <rect x="224" y="352" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="301" y="410" text-anchor="middle" font-size="40">🍞</text>
+  <text x="301" y="466" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Tasty Bread Loaf</text>
+  <text x="301" y="482" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱65.00</text>
+  <text x="301" y="497" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 30</text>
+
+  <!-- P7 -->
+  <rect x="404" y="342" width="186" height="160" rx="10" fill="white"/>
+  <rect x="420" y="352" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="497" y="410" text-anchor="middle" font-size="40">🧃</text>
+  <text x="497" y="466" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Orange Juice 250ml</text>
+  <text x="497" y="482" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱28.00</text>
+  <text x="497" y="497" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 40</text>
+
+  <!-- P8 Out of stock badge -->
+  <rect x="600" y="342" width="186" height="160" rx="10" fill="white" opacity="0.7"/>
+  <rect x="616" y="352" width="154" height="90" rx="8" fill="#f8fafc" opacity="0.6"/>
+  <text x="693" y="410" text-anchor="middle" font-size="40" opacity="0.4">🥫</text>
+  <text x="693" y="466" text-anchor="middle" font-size="12" font-weight="600" fill="#94a3b8">Sardines in Tomato</text>
+  <text x="693" y="482" text-anchor="middle" font-size="13" font-weight="700" fill="#94a3b8">₱42.00</text>
+  <rect x="640" y="430" width="104" height="24" rx="6" fill="#fee2e2"/>
+  <text x="692" y="446" text-anchor="middle" font-size="11" font-weight="600" fill="#b91c1c">Out of Stock</text>
+
+  <!-- Row 3 -->
+  <rect x="12" y="512" width="186" height="160" rx="10" fill="white"/>
+  <rect x="28" y="522" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="105" y="580" text-anchor="middle" font-size="40">🧹</text>
+  <text x="105" y="636" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Broom Stick</text>
+  <text x="105" y="652" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱120.00</text>
+  <text x="105" y="667" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 8</text>
+
+  <rect x="208" y="512" width="186" height="160" rx="10" fill="white"/>
+  <rect x="224" y="522" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="301" y="580" text-anchor="middle" font-size="40">🧼</text>
+  <text x="301" y="636" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Safeguard Soap 135g</text>
+  <text x="301" y="652" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱48.00</text>
+  <text x="301" y="667" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 55</text>
+
+  <rect x="404" y="512" width="186" height="160" rx="10" fill="white"/>
+  <rect x="420" y="522" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="497" y="580" text-anchor="middle" font-size="40">☕</text>
+  <text x="497" y="636" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">3-in-1 Coffee 10s</text>
+  <text x="497" y="652" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱78.00</text>
+  <text x="497" y="667" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 36</text>
+
+  <rect x="600" y="512" width="186" height="160" rx="10" fill="white"/>
+  <rect x="616" y="522" width="154" height="90" rx="8" fill="#f8fafc"/>
+  <text x="693" y="580" text-anchor="middle" font-size="40">🍬</text>
+  <text x="693" y="636" text-anchor="middle" font-size="12" font-weight="600" fill="#1e293b">Candy Assorted 100g</text>
+  <text x="693" y="652" text-anchor="middle" font-size="13" font-weight="700" fill="#4f46e5">₱22.00</text>
+  <text x="693" y="667" text-anchor="middle" font-size="10" fill="#94a3b8">Stock: 90</text>
+
+  <!-- Pagination -->
+  <rect x="12" y="682" width="800" height="36" rx="8" fill="white"/>
+  <text x="24" y="705" font-size="12" fill="#64748b">Showing 12 of 148 products</text>
+  <rect x="695" y="688" width="28" height="24" rx="4" fill="#f1f5f9"/>
+  <text x="709" y="705" text-anchor="middle" font-size="12" fill="#64748b">‹</text>
+  <rect x="726" y="688" width="28" height="24" rx="4" fill="#4f46e5"/>
+  <text x="740" y="705" text-anchor="middle" font-size="12" font-weight="600" fill="white">1</text>
+  <rect x="757" y="688" width="28" height="24" rx="4" fill="#f1f5f9"/>
+  <text x="771" y="705" text-anchor="middle" font-size="12" fill="#64748b">2</text>
+  <rect x="788" y="688" width="28" height="24" rx="4" fill="#f1f5f9"/>
+  <text x="802" y="705" text-anchor="middle" font-size="12" fill="#64748b">›</text>
+
+  <!-- ===== RIGHT PANEL: Cart & Checkout ===== -->
+  <rect x="824" y="70" width="604" height="800" rx="12" fill="white"/>
+  <rect x="824" y="70" width="604" height="52" rx="12" fill="#1e293b"/>
+  <rect x="824" y="100" width="604" height="22" fill="#1e293b"/>
+  <text x="1040" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="white">🛒  Current Transaction</text>
+  <text x="1356" y="102" text-anchor="middle" font-size="12" fill="rgba(255,255,255,0.6)">TXN-001</text>
+
+  <!-- Cart header -->
+  <rect x="824" y="122" width="604" height="30" fill="#f8fafc"/>
+  <text x="848" y="142" font-size="11" font-weight="600" fill="#94a3b8">PRODUCT</text>
+  <text x="1090" y="142" font-size="11" font-weight="600" fill="#94a3b8">QTY</text>
+  <text x="1190" y="142" font-size="11" font-weight="600" fill="#94a3b8">PRICE</text>
+  <text x="1310" y="142" font-size="11" font-weight="600" fill="#94a3b8">SUBTOTAL</text>
+
+  <!-- Cart items -->
+  <!-- Item 1 -->
+  <line x1="824" y1="152" x2="1428" y2="152" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="848" y="173" font-size="12" font-weight="600" fill="#1e293b">Mineral Water 500ml</text>
+  <text x="848" y="189" font-size="11" fill="#94a3b8">₱18.00 each</text>
+  <rect x="1070" y="160" width="80" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="1082" y="179" font-size="12" fill="#64748b">−</text>
+  <text x="1110" y="179" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">3</text>
+  <text x="1138" y="179" font-size="12" fill="#64748b">+</text>
+  <text x="1210" y="176" font-size="12" fill="#374151">₱18.00</text>
+  <text x="1320" y="176" font-size="13" font-weight="700" fill="#1e293b">₱54.00</text>
+  <text x="1400" y="176" font-size="14" fill="#ef4444">✕</text>
+
+  <!-- Item 2 -->
+  <line x1="824" y1="202" x2="1428" y2="202" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="848" y="223" font-size="12" font-weight="600" fill="#1e293b">Coca-Cola Regular</text>
+  <text x="848" y="239" font-size="11" fill="#94a3b8">₱35.00 each</text>
+  <rect x="1070" y="210" width="80" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="1082" y="229" font-size="12" fill="#64748b">−</text>
+  <text x="1110" y="229" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">2</text>
+  <text x="1138" y="229" font-size="12" fill="#64748b">+</text>
+  <text x="1210" y="226" font-size="12" fill="#374151">₱35.00</text>
+  <text x="1320" y="226" font-size="13" font-weight="700" fill="#1e293b">₱70.00</text>
+  <text x="1400" y="226" font-size="14" fill="#ef4444">✕</text>
+
+  <!-- Item 3 -->
+  <line x1="824" y1="252" x2="1428" y2="252" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="848" y="273" font-size="12" font-weight="600" fill="#1e293b">Lay's Chips Original</text>
+  <text x="848" y="289" font-size="11" fill="#94a3b8">₱55.00 each</text>
+  <rect x="1070" y="260" width="80" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="1082" y="279" font-size="12" fill="#64748b">−</text>
+  <text x="1110" y="279" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">1</text>
+  <text x="1138" y="279" font-size="12" fill="#64748b">+</text>
+  <text x="1210" y="276" font-size="12" fill="#374151">₱55.00</text>
+  <text x="1320" y="276" font-size="13" font-weight="700" fill="#1e293b">₱55.00</text>
+  <text x="1400" y="276" font-size="14" fill="#ef4444">✕</text>
+
+  <!-- Item 4 -->
+  <line x1="824" y1="302" x2="1428" y2="302" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="848" y="323" font-size="12" font-weight="600" fill="#1e293b">Fresh Milk 1L</text>
+  <text x="848" y="339" font-size="11" fill="#94a3b8">₱90.00 each</text>
+  <rect x="1070" y="310" width="80" height="28" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="1082" y="329" font-size="12" fill="#64748b">−</text>
+  <text x="1110" y="329" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">2</text>
+  <text x="1138" y="329" font-size="12" fill="#64748b">+</text>
+  <text x="1210" y="326" font-size="12" fill="#374151">₱90.00</text>
+  <text x="1320" y="326" font-size="13" font-weight="700" fill="#1e293b">₱180.00</text>
+  <text x="1400" y="326" font-size="14" fill="#ef4444">✕</text>
+
+  <!-- Divider -->
+  <line x1="824" y1="358" x2="1428" y2="358" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Subtotals -->
+  <text x="900" y="385" font-size="13" fill="#64748b">Subtotal</text>
+  <text x="1350" y="385" text-anchor="end" font-size="13" fill="#374151">₱359.00</text>
+
+  <text x="900" y="412" font-size="13" fill="#64748b">Discount</text>
+  <text x="1350" y="412" text-anchor="end" font-size="13" fill="#059669">− ₱0.00</text>
+
+  <text x="900" y="439" font-size="13" fill="#64748b">Tax (0%)</text>
+  <text x="1350" y="439" text-anchor="end" font-size="13" fill="#374151">₱0.00</text>
+
+  <line x1="840" y1="452" x2="1412" y2="452" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Total -->
+  <text x="900" y="480" font-size="18" font-weight="700" fill="#1e293b">TOTAL</text>
+  <text x="1350" y="480" text-anchor="end" font-size="24" font-weight="700" fill="#4f46e5">₱359.00</text>
+
+  <!-- Payment method selector -->
+  <text x="848" y="508" font-size="13" font-weight="600" fill="#374151">Payment Method</text>
+  <rect x="840" y="516" width="110" height="36" rx="8" fill="#4f46e5"/>
+  <text x="895" y="539" text-anchor="middle" font-size="12" font-weight="600" fill="white">💵 Cash</text>
+  <rect x="960" y="516" width="130" height="36" rx="8" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="1025" y="539" text-anchor="middle" font-size="12" fill="#64748b">📱 E-Wallet</text>
+  <rect x="1100" y="516" width="110" height="36" rx="8" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="1155" y="539" text-anchor="middle" font-size="12" fill="#64748b">💳 Card</text>
+
+  <!-- Cash tendered -->
+  <text x="848" y="575" font-size="13" font-weight="600" fill="#374151">Cash Tendered</text>
+  <rect x="840" y="582" width="302" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="860" y="609" font-size="18" font-weight="600" fill="#1e293b">₱</text>
+  <text x="878" y="609" font-size="18" font-weight="600" fill="#1e293b">400.00</text>
+  <text x="1160" y="609" font-size="13" fill="#94a3b8">← Enter Amount</text>
+
+  <!-- Change -->
+  <rect x="840" y="636" width="302" height="44" rx="8" fill="#ecfdf5"/>
+  <text x="860" y="655" font-size="11" fill="#059669">Change</text>
+  <text x="860" y="673" font-size="18" font-weight="700" fill="#059669">₱ 41.00</text>
+
+  <!-- Quick amounts -->
+  <rect x="1152" y="582" width="76" height="44" rx="8" fill="#f1f5f9"/>
+  <text x="1190" y="609" text-anchor="middle" font-size="13" font-weight="600" fill="#374151">₱500</text>
+  <rect x="1236" y="582" width="76" height="44" rx="8" fill="#f1f5f9"/>
+  <text x="1274" y="609" text-anchor="middle" font-size="13" font-weight="600" fill="#374151">₱1k</text>
+  <rect x="1320" y="582" width="92" height="44" rx="8" fill="#f1f5f9"/>
+  <text x="1366" y="609" text-anchor="middle" font-size="13" font-weight="600" fill="#374151">Exact</text>
+
+  <!-- Action buttons -->
+  <rect x="840" y="696" width="190" height="48" rx="10" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="935" y="725" text-anchor="middle" font-size="13" font-weight="600" fill="#64748b">🗑 Clear Cart</text>
+
+  <rect x="1038" y="696" width="190" height="48" rx="10" fill="none" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="1133" y="725" text-anchor="middle" font-size="13" font-weight="600" fill="#d97706">⏸ Hold Order</text>
+
+  <!-- Main Checkout Button -->
+  <rect x="840" y="756" width="572" height="56" rx="12" fill="url(#btnSuccess)"/>
+  <text x="1126" y="791" text-anchor="middle" font-size="16" font-weight="700" fill="white">✓  Process Payment — ₱359.00</text>
+
+  <!-- Items count badge -->
+  <rect x="840" y="820" width="572" height="38" rx="8" fill="#f8fafc"/>
+  <text x="1126" y="844" text-anchor="middle" font-size="12" fill="#64748b">8 items in cart · Customer: Walk-in</text>
+
+  <!-- Screen label -->
+  <text x="12" y="876" font-size="11" fill="#94a3b8">FIGMA DESIGN — Cashier POS Screen · Galactic POS System v1.0</text>
+</svg>
